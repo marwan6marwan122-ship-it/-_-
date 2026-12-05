@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09291f">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="مصر | حكاية وطن">
+<meta property="og:description" content="رحلة تفاعلية لاكتشاف تاريخ مصر ومحافظاتها وآثارها وشخصياتها وثقافتها.">
+<meta property="og:type" content="website">
+<meta name="description" content="مصر | حكاية وطن: موسوعة تعليمية لاستكشاف الآثار والمحافظات والشخصيات والسياحة والثقافة المصرية.">
+<title>مصر | حكاية وطن</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f1e8;--paper:#fffdf8;--text:#25352d;--muted:#778178;--green:#124b37;--deep:#09291f;--gold:#d6b36c;--border:#e9e1d2;--section:#eee8da;--shadow:0 12px 35px #30241412}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--text);font-family:Cairo,sans-serif}button,input{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.container{width:min(1180px,92%);margin:auto}
+header{background:var(--deep);color:white;position:sticky;top:0;z-index:50}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:15px}.logo{display:flex;align-items:center;gap:10px}.logo-icon{font-size:34px}.logo h2{font-size:19px;margin:0}.logo small{color:#d8bd7d;font-size:10px}.links{display:flex;gap:16px;align-items:center}.links a{font-size:12px;color:#e5e9e5}.links a:hover{color:var(--gold)}.navbtn{border:1px solid #ffffff44;background:#ffffff12;color:white;padding:9px 12px;border-radius:10px}.menu{display:none}
+.hero{min-height:590px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#061c16ed 0%,#09291fba 52%,#09291f45 100%),url('https://commons.wikimedia.org/wiki/Special:FilePath/The_Giza_Pyramids.jpg?width=1800') center 45%/cover;position:relative}.hero:after{content:"";position:absolute;inset:12px;border:1px solid #d6b36c55;pointer-events:none}.hero-content{padding:80px 0;position:relative;z-index:1}.kicker{color:var(--gold);font-weight:900;letter-spacing:2px}.hero h1{font-size:clamp(38px,6vw,72px);line-height:1.4;margin:18px 0}.hero h1 span{color:var(--gold)}.hero p{max-width:620px;line-height:2.1;color:#e6e9e5}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:12px 23px;border-radius:10px;border:0;font-weight:800}.btn-gold{background:var(--gold);color:#18271f}.btn-outline{background:#ffffff16;border:1px solid #ffffff66;color:white}
+.network-banner{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:20px auto 0;padding:13px 16px;border:1px solid #d6b36c77;border-radius:12px;background:var(--paper);color:var(--text);font-size:12px}.network-banner strong{color:var(--green)}.search-wrap{position:relative;margin-top:22px;z-index:10}.searchbox{background:var(--paper);border:1px solid var(--border);padding:12px;display:flex;gap:10px;border-radius:17px;box-shadow:var(--shadow)}.searchbox input{flex:1;min-width:0;border:0;outline:0;background:none;color:var(--text);padding:10px}.searchbox button{background:var(--green);color:white;border:0;border-radius:10px;padding:10px 22px}.suggestions{display:none;position:absolute;top:68px;right:0;left:0;background:var(--paper);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow);overflow:hidden;max-height:350px;overflow-y:auto}.suggestions.show{display:block}.suggestion{padding:13px 17px;cursor:pointer;border-bottom:1px solid var(--border)}.suggestion:hover{background:#f0eadc}.suggestion small{display:block;color:var(--muted);line-height:1.7}
+section{padding:75px 0}.section-alt{background:var(--section)}.heading{text-align:center;margin-bottom:35px}.heading small{color:#a17d35;font-weight:900}.heading h2{font-size:32px;margin:8px 0}.heading p{color:var(--muted);font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:var(--paper);border:1px solid var(--border);border-radius:17px;overflow:hidden;box-shadow:var(--shadow);transition:.3s}.card:hover{transform:translateY(-5px)}
+.photo{position:relative;aspect-ratio:16/10;min-height:190px;overflow:hidden;background:linear-gradient(135deg,#183f30,#c0a36a);isolation:isolate}.photo img,.person-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block;background:#e9e1d2;transition:transform .45s;z-index:1}.photo.portrait img{object-position:center 20%}.card:hover .photo img{transform:scale(1.035)}.fallback{display:none;position:absolute;inset:0;align-items:center;justify-content:center;font-size:65px;color:white;z-index:2;background:linear-gradient(135deg,#183f30,#c0a36a)}.is-error img{display:none!important}.is-error .fallback{display:flex}.image-status{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;padding:18px;text-align:center;color:#fff;background:rgba(8,28,21,.76);backdrop-filter:blur(2px);font-size:13px}.image-status .status-main{font-weight:800;line-height:1.7}.image-status .status-sub{font-size:11px;opacity:.9;line-height:1.7}.spinner{width:27px;height:27px;border:3px solid #ffffff55;border-top-color:#f2d69a;border-radius:50%;animation:spin .8s linear infinite}.retry-image{display:none;border:1px solid #f2d69a;background:#d6b36c;color:#17231f;border-radius:8px;padding:7px 15px;font-weight:800}.is-loaded .image-status{display:none}.photo-label{position:absolute;z-index:4;right:12px;bottom:11px;max-width:calc(100% - 24px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:5px 11px;border-radius:7px;color:#fff;background:rgba(8,28,21,.78);border:1px solid #ffffff45;font-size:12px;font-weight:800;pointer-events:none}@keyframes spin{to{transform:rotate(360deg)}}.card-body{padding:19px}.card h3{margin:0 0 8px;font-size:18px}.card p{font-size:13px;color:var(--muted);line-height:2;margin:0}.more{display:inline-block;color:#17744e;font-weight:900;font-size:13px;margin-top:13px;cursor:pointer}.credit-link{font-size:11px!important;margin-right:12px}.pill{display:inline-block;background:#eae2ce;color:#715b2f;border-radius:30px;padding:4px 11px;font-size:11px;font-weight:800;margin-bottom:10px}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.cat{background:var(--paper);border:1px solid var(--border);border-radius:15px;padding:22px;text-align:center;transition:.2s}.cat:hover{background:var(--green);color:white;transform:translateY(-4px)}.cat span{font-size:35px;display:block}.cat strong{font-size:13px;display:block;margin-top:8px}.govtools{display:flex;gap:10px;margin-bottom:20px}.govtools input{flex:1;min-width:0;padding:13px;border-radius:10px;border:1px solid var(--border);background:var(--paper);color:var(--text)}.govlist{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}.gov{background:var(--paper);border:1px solid var(--border);border-radius:11px;padding:13px;text-align:center;cursor:pointer;font-weight:700;color:var(--text)}.gov:hover{border-color:var(--green);color:var(--green)}.govdetail{display:none;margin-top:20px;background:var(--paper);border:1px solid var(--border);border-radius:15px;padding:22px;line-height:2}.president-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.person{background:var(--paper);border-radius:18px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow)}.person-photo{height:340px;position:relative;overflow:hidden;background:linear-gradient(135deg,#183f30,#c0a36a)}.person-body{padding:23px}.person-body p{line-height:2;color:var(--muted);font-size:14px}.person-body a{display:inline-block;color:#18714c;font-weight:900;margin-top:10px}.news{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.news a{background:var(--paper);border:1px solid var(--border);border-radius:14px;padding:20px}.news a:hover{border-color:var(--gold)}.news h3{font-size:16px}.news p{color:var(--muted);font-size:13px;line-height:1.9}.news b{color:var(--green)}
+.quiz{max-width:720px;margin:auto;background:var(--paper);border:1px solid var(--border);padding:28px;border-radius:18px;box-shadow:var(--shadow)}.progress{height:7px;background:var(--border);border-radius:10px;margin:18px 0}.progress div{height:100%;width:0;background:var(--green);border-radius:10px;transition:.3s}.question{font-weight:900;font-size:20px;margin-bottom:18px}.answers{display:grid;gap:10px}.answer{padding:13px;text-align:right;background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--text)}.answer:hover{border-color:var(--green)}.answer.correct{background:#dff2e3;border-color:#19864b;color:#155b30}.answer.wrong{background:#f9e1dc;border-color:#bd4d3b;color:#923525}.answer:disabled{cursor:default}.quiz-footer{display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:10px}.hidden{display:none!important}
+.modal{display:none;position:fixed;inset:0;background:#0009;z-index:90;align-items:center;justify-content:center;padding:18px}.modal-content{width:min(620px,100%);background:var(--paper);border-radius:18px;padding:28px;position:relative;max-height:85vh;overflow:auto}.modal-content h2{margin-top:5px}.modal-content p{line-height:2;color:var(--muted)}.close{position:absolute;left:15px;top:10px;border:0;background:none;font-size:26px;color:var(--text)}
+.assistant-launch{position:fixed;bottom:22px;left:22px;z-index:80;width:65px;height:65px;border-radius:50%;border:3px solid #f1d79b;background:var(--green);color:white;font-size:27px;box-shadow:0 7px 25px #0004}.assistant{position:fixed;bottom:100px;left:22px;width:min(370px,calc(100% - 30px));height:510px;max-height:70vh;z-index:80;background:var(--paper);border:1px solid var(--border);border-radius:19px;box-shadow:0 15px 50px #0003;display:none;flex-direction:column;overflow:hidden}.assistant.open{display:flex}.assistant-head{background:var(--green);color:white;padding:15px;display:flex;justify-content:space-between;align-items:center}.assistant-head small{display:block;color:#d9e9de;font-size:11px}.assistant-head button{background:none;border:0;color:white;font-size:22px}.chat-messages{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:12px}.msg{padding:11px 13px;border-radius:13px;font-size:13px;line-height:1.9;max-width:92%;white-space:pre-line}.bot{background:#eee9dc;align-self:flex-start;color:#27382e}.user{background:#d8ebdf;align-self:flex-end;color:#16432f}.quick{display:flex;flex-wrap:wrap;gap:7px}.quick button{background:var(--paper);border:1px solid #c8b98e;border-radius:20px;padding:7px 10px;font-size:11px;color:var(--green)}.chat-input{display:flex;gap:7px;padding:11px;border-top:1px solid var(--border)}.chat-input input{flex:1;min-width:0;border:1px solid var(--border);background:var(--bg);color:var(--text);border-radius:9px;padding:10px}.chat-input button{border:0;background:var(--green);color:white;border-radius:9px;padding:9px 14px}
+footer{background:var(--deep);color:white;padding:45px 0 20px}.footergrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}footer h3{color:var(--gold)}footer p,footer a{font-size:13px;line-height:2;color:#c5d2c8}.copy{text-align:center;border-top:1px solid #ffffff25;margin-top:25px;padding-top:18px;font-size:12px;color:#aab9ae}.image-credits{margin-top:24px;padding:15px;border:1px solid #ffffff35;border-radius:12px;color:#e8e2d3}.image-credits summary{cursor:pointer;color:var(--gold);font-weight:800}.image-credits p{font-size:12px}
+body.dark .suggestion:hover{background:#30463a}body.dark .cat:hover{background:#315b46}body.dark .more,body.dark .person-body a{color:#8bd0a6}body.dark .news b,body.dark .network-banner strong{color:#d6b36c}body.dark .bot{background:#34483b;color:#f1f1e8}body.dark .user{background:#345a43;color:#fff}body.dark .network-banner{background:var(--paper);color:var(--text)}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media(max-width:950px){.links{display:none;position:absolute;top:76px;right:0;left:0;background:var(--deep);padding:20px;flex-direction:column;align-items:stretch}.links.show{display:flex}.menu{display:inline-block}.grid,.news{grid-template-columns:repeat(2,1fr)}.govlist{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){.hero{min-height:490px;background-position:57% center}.grid,.news,.president-grid{grid-template-columns:1fr}.categories{grid-template-columns:repeat(2,1fr)}.govlist{grid-template-columns:repeat(2,1fr)}.person-photo{height:290px}.heading h2{font-size:25px}.footergrid{grid-template-columns:1fr}.assistant{left:10px;bottom:88px}.assistant-launch{left:15px;bottom:15px}.searchbox button{padding:9px 14px}}
+
+/* تحسينات الإصدار المطوّر */
+.skip-link{position:fixed;top:-60px;right:12px;z-index:200;background:var(--gold);color:#17231f;padding:10px 16px;border-radius:0 0 10px 10px;font-weight:900}.skip-link:focus{top:0}
+.reading-track{height:3px;background:#ffffff24;position:sticky;top:76px;z-index:49}.reading-track span{display:block;height:100%;width:0;background:var(--gold);transition:width .12s linear}
+.quick-stats{padding:0 0 22px}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stat{background:var(--paper);border:1px solid var(--border);border-radius:14px;padding:15px;text-align:center;box-shadow:var(--shadow)}.stat strong{display:block;color:#a17d35;font-size:27px;font-weight:900}.stat span{font-size:12px;color:var(--muted)}
+.timeline{max-width:850px;margin:auto;display:grid;gap:14px}.timeline-item{display:grid;grid-template-columns:58px 1fr;gap:16px;align-items:start;background:var(--paper);border:1px solid var(--border);border-radius:15px;padding:18px}.timeline-icon{width:52px;height:52px;display:grid;place-items:center;background:var(--section);border-radius:14px;font-size:25px}.timeline-item h3{margin:0 0 5px;font-size:17px}.timeline-item p{margin:0;color:var(--muted);font-size:13px;line-height:2}
+.culture-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.culture-card{background:var(--paper);color:var(--text);border:1px solid var(--border);border-radius:16px;padding:22px;text-align:right;display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-height:180px;transition:.2s}.culture-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:var(--shadow)}.culture-card>span{font-size:34px}.culture-card strong{font-size:15px}.culture-card small{font-size:12px;line-height:1.8;color:var(--muted)}
+.about-box{display:grid;grid-template-columns:1fr 190px;gap:28px;align-items:center;background:var(--paper);border:1px solid var(--border);border-radius:22px;padding:30px;box-shadow:var(--shadow)}.about-box small{color:#a17d35;font-weight:900}.about-box h2{margin:5px 0 12px}.about-box p{color:var(--muted);font-size:14px;line-height:2}.about-box .about-note{font-size:12px;padding-top:10px;border-top:1px solid var(--border)}.about-mark{width:165px;height:165px;border-radius:50%;background:linear-gradient(145deg,var(--green),var(--deep));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-size:40px;border:5px solid #d6b36c55}.about-mark strong{font-size:23px}.about-mark span{font-size:13px;color:#e5c987}
+.more{border:0;background:none;padding:0;font-family:inherit}.suggestion{display:block;width:100%;text-align:right;background:transparent;color:var(--text);font-family:inherit;border:0}.suggestion.no-result{cursor:default}.suggestion small{font-weight:400}.gov[hidden]{display:none!important}.back-top{position:fixed;right:22px;bottom:22px;width:45px;height:45px;border-radius:13px;border:1px solid var(--gold);background:var(--deep);color:#fff;font-size:24px;z-index:70;opacity:0;pointer-events:none;transform:translateY(10px);transition:.2s}.back-top.visible{opacity:1;pointer-events:auto;transform:translateY(0)}.noscript-note{margin:20px auto;padding:14px;width:min(900px,92%);background:#fff2cd;color:#684b12;border-radius:12px;text-align:center}
+body.modal-open{overflow:hidden}body.dark .culture-card{color:var(--text)}body.dark .timeline-item{background:var(--paper)}body.dark .stat{background:var(--paper)}
+@media(max-width:950px){.culture-grid{grid-template-columns:repeat(2,1fr)}.reading-track{top:76px}}
+@media(max-width:600px){.stats-grid{grid-template-columns:repeat(2,1fr)}.culture-grid{grid-template-columns:1fr 1fr}.about-box{grid-template-columns:1fr;text-align:center}.about-mark{margin:auto;width:135px;height:135px}.timeline-item{grid-template-columns:46px 1fr;padding:14px}.timeline-icon{width:44px;height:44px}.back-top{right:14px;bottom:88px}.quick-stats{padding-bottom:10px}}
+@media(max-width:380px){.culture-grid{grid-template-columns:1fr}.stats-grid{gap:8px}.stat{padding:12px}}
+
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">تخطي إلى المحتوى الرئيسي</a>
+<header>
+ <div class="container nav">
+  <a class="logo" href="#home"><span class="logo-icon">🇪🇬</span><div><h2>مصر | حكاية وطن</h2><small>اكتشف حضارة لا تنتهي</small></div></a>
+  <nav class="links" id="links" aria-label="القائمة الرئيسية">
+   <a href="#home">الرئيسية</a><a href="#explore">استكشف</a><a href="#governorates">المحافظات</a><a href="#monuments">الآثار</a><a href="#people">الشخصيات</a><a href="#tourism">السياحة</a><a href="#culture">الثقافة</a><a href="#presidency">الرئاسة</a><a href="#news">المصادر</a><a href="#quiz">اختبر نفسك</a>
+  </nav>
+  <div><button class="navbtn" onclick="toggleDark()" aria-label="تبديل الوضع الليلي" title="تبديل الوضع الليلي">◐</button><button class="navbtn menu" onclick="document.getElementById('links').classList.toggle('show')" aria-label="فتح القائمة">☰</button></div>
+ </div>
+</header>
+<div class="reading-track" aria-hidden="true"><span id="readingProgress"></span></div>
+<main id="main">
+<section class="hero" id="home"><div class="container hero-content"><div class="kicker">موسوعة مصر الحضارية</div><h1>هنا مصر...<br><span>أرض التاريخ والمستقبل</span></h1><p>من عظمة الأهرامات إلى مشاهد النيل، ومن عراقة القاهرة إلى سحر أسوان. اكتشف حكايات وطن صنع حضارة وألهم العالم.</p><div class="actions"><a class="btn btn-gold" href="#explore">ابدأ رحلتك</a><a class="btn btn-outline" href="#monuments">اكتشف الآثار</a></div></div></section>
+<section class="quick-stats" aria-label="أرقام من الموسوعة"><div class="container stats-grid">
+ <div class="stat"><strong>٢٧</strong><span>محافظة مصرية</span></div>
+ <div class="stat"><strong>٨</strong><span>معالم وآثار</span></div>
+ <div class="stat"><strong>٤</strong><span>وجهات سياحية</span></div>
+ <div class="stat"><strong>٦</strong><span>شخصيات مصرية</span></div>
+</div></section>
+
+<div class="container"><div class="network-banner" role="status" aria-live="polite"><span>🌐 صور الموقع تُحمَّل من الإنترنت. قد يستغرق ظهورها بضع ثوانٍ؛ تأكد من اتصال إنترنت جيد.</span><strong id="imageProgress">جاري تجهيز الصور...</strong></div></div>
+<div class="container search-wrap"><div class="searchbox"><input id="search" placeholder="ابحث عن محافظة أو أثر أو شخصية مصرية..." autocomplete="off" aria-label="البحث في الموسوعة"><button onclick="doSearch()">بحث 🔎</button></div><div class="suggestions" id="suggestions"></div></div>
+
+<section id="explore"><div class="container"><div class="heading"><small>رحلتك تبدأ هنا</small><h2>اكتشف مصر من كل جوانبها</h2><p>اختر ما تريد معرفته واستكشف الموسوعة</p></div><div class="categories">
+<a class="cat" href="#governorates"><span>🗺️</span><strong>محافظات مصر</strong></a><a class="cat" href="#monuments"><span>🏛️</span><strong>الآثار المصرية</strong></a><a class="cat" href="#people"><span>🌟</span><strong>الشخصيات المؤثرة</strong></a><a class="cat" href="#presidency"><span>🇪🇬</span><strong>الرئاسة المصرية</strong></a><a class="cat" href="#news"><span>📰</span><strong>أخبار مصر</strong></a><a class="cat" href="#quiz"><span>🧠</span><strong>اختبر معلوماتك</strong></a><a class="cat" href="#tourism"><span>🌴</span><strong>السياحة والطبيعة</strong></a><a class="cat" href="#culture"><span>🎭</span><strong>الثقافة والتراث</strong></a>
+</div></div></section>
+
+<section id="governorates"><div class="container"><div class="heading"><small>خريطة الوطن</small><h2>محافظات جمهورية مصر العربية</h2><p>اختر المحافظة لتعرف نبذة عنها</p></div><div class="govtools"><input id="govSearch" placeholder="اكتب اسم المحافظة..." oninput="filterGov()" aria-label="ابحث عن محافظة"></div><div class="govlist" id="govlist"></div><div class="govdetail" id="govdetail" aria-live="polite"></div></div></section>
+
+<section id="monuments" class="section-alt"><div class="container"><div class="heading"><small>كنوز الحضارة</small><h2>آثار مصر ومعالمها التاريخية</h2><p>صور ومعلومات عن أشهر المعالم الأثرية</p></div><div class="grid" id="monumentGrid"></div></div></section>
+<section id="tourism"><div class="container"><div class="heading"><small>جمال الطبيعة</small><h2>السياحة في مصر</h2><p>من الشواطئ إلى الواحات والنيل</p></div><div class="grid" id="tourismGrid"></div></div></section>
+<section id="people" class="section-alt"><div class="container"><div class="heading"><small>أعلام صنعوا التاريخ</small><h2>شخصيات مصرية مؤثرة</h2><p>علماء وأدباء وفنانون ورياضيون</p></div><div class="grid" id="peopleGrid"></div></div></section>
+
+<section id="presidency"><div class="container"><div class="heading"><small>مؤسسات الدولة</small><h2>الرئاسة المصرية</h2><p>تعريف بالشخصيات والمؤسسة الرسمية</p></div><div class="president-grid">
+<article class="person"><div class="person-photo" data-photo-frame><img data-src="https://upload.wikimedia.org/wikipedia/commons/2/29/Abd_al-Fattah_al-Sisi_%28crop%29.png" data-label="الرئيس عبد الفتاح السيسي" data-emoji="🇪🇬" alt="صورة الرئيس عبد الفتاح السيسي" loading="lazy" decoding="async"><div class="fallback">🇪🇬</div></div><div class="person-body"><span class="pill">رئيس جمهورية مصر العربية</span><h2>الرئيس عبد الفتاح السيسي</h2><p>قسم تعريفي بالسيرة العامة لرئيس الجمهورية، ومؤسسة الرئاسة والبيانات والقرارات والفعاليات الرسمية.</p><a href="https://www.presidency.eg/ar/" target="_blank" rel="noopener noreferrer">الموقع الرسمي لرئاسة الجمهورية ←</a></div></article>
+<article class="person"><div class="person-photo" data-photo-frame><img data-src="https://fmcdn.alqaheranews.net/060652b0-bda3-11ed-b2bc-ffa59c3a5a65-file-1678274339662-600723816?compress=80&amp;gravity=face&amp;w=900" data-label="السيدة انتصار السيسي" data-emoji="🌿" alt="صورة السيدة انتصار السيسي" loading="lazy" decoding="async"><div class="fallback">🌿</div></div><div class="person-body"><span class="pill">قرينة رئيس الجمهورية</span><h2>السيدة انتصار السيسي</h2><p>قسم تعريفي بالأنشطة والمشاركات المجتمعية والفعاليات والمبادرات المنشورة عبر المصادر الرسمية.</p><a href="https://www.presidency.eg/ar/" target="_blank" rel="noopener noreferrer">متابعة الموقع الرسمي ←</a></div></article>
+</div></div></section>
+
+<section id="news" class="section-alt"><div class="container"><div class="heading"><small>من المصادر</small><h2>أخبار ومؤسسات مصر</h2><p>اضغط على المصدر لمتابعة آخر الأخبار المنشورة</p></div><div class="news">
+<a href="https://www.presidency.eg/ar/" target="_blank" rel="noopener noreferrer"><h3>🏛️ رئاسة الجمهورية</h3><p>البيانات والفعاليات الرسمية.</p><b>زيارة الموقع ←</b></a>
+<a href="https://sis.gov.eg/" target="_blank" rel="noopener noreferrer"><h3>🇪🇬 الهيئة العامة للاستعلامات</h3><p>معلومات وتقارير عن مصر.</p><b>زيارة الموقع ←</b></a>
+<a href="https://gate.ahram.org.eg/" target="_blank" rel="noopener noreferrer"><h3>📰 بوابة الأهرام</h3><p>أخبار وتقارير متنوعة.</p><b>زيارة الموقع ←</b></a>
+<a href="https://mota.gov.eg/" target="_blank" rel="noopener noreferrer"><h3>🏺 وزارة السياحة والآثار</h3><p>أخبار المتاحف والمواقع الأثرية.</p><b>زيارة الموقع ←</b></a>
+<a href="https://www.cabinet.gov.eg/" target="_blank" rel="noopener noreferrer"><h3>🏢 مجلس الوزراء</h3><p>البيانات الحكومية الرسمية.</p><b>زيارة الموقع ←</b></a>
+<a href="https://www.capmas.gov.eg/" target="_blank" rel="noopener noreferrer"><h3>📊 الجهاز المركزي للإحصاء</h3><p>البيانات والإحصاءات الرسمية.</p><b>زيارة الموقع ←</b></a>
+</div></div></section>
+
+<section id="timeline" class="section-alt"><div class="container"><div class="heading"><small>رحلة عبر الزمن</small><h2>محطات من تاريخ مصر</h2><p>نظرة مبسطة على العصور التي تركت بصمتها في هوية مصر</p></div><div class="timeline">
+ <article class="timeline-item"><span class="timeline-icon">𓂀</span><div><h3>مصر القديمة</h3><p>حضارة امتدت على ضفاف النيل، وخلّفت الأهرامات والمعابد والكتابة والعلوم والفنون.</p></div></article>
+ <article class="timeline-item"><span class="timeline-icon">🏺</span><div><h3>العصر اليوناني والروماني</h3><p>مرحلة تفاعلت فيها مصر مع ثقافات البحر المتوسط، وبرزت الإسكندرية مركزًا للعلم والتجارة.</p></div></article>
+ <article class="timeline-item"><span class="timeline-icon">✝️</span><div><h3>العصر القبطي</h3><p>تطورت خلاله ملامح من التراث المصري المسيحي، وازدهرت العمارة والفنون والكتابة القبطية.</p></div></article>
+ <article class="timeline-item"><span class="timeline-icon">🕌</span><div><h3>العصور الإسلامية</h3><p>شهدت مصر تطورًا معماريًا وثقافيًا، وتنوعت آثارها بين المساجد والمدارس والأسوار والقلع.</p></div></article>
+ <article class="timeline-item"><span class="timeline-icon">🇪🇬</span><div><h3>مصر الحديثة والمعاصرة</h3><p>تواصل مصر بناء مؤسساتها وتطوير مدنها والحفاظ على تراثها ومكانتها الثقافية.</p></div></article>
+</div></div></section>
+
+<section id="culture"><div class="container"><div class="heading"><small>الهوية المصرية</small><h2>ثقافتنا وتراثنا</h2><p>تفاصيل صغيرة تحكي الكثير عن روح المجتمع المصري</p></div><div class="culture-grid">
+ <button class="culture-card" type="button" onclick="openModal('المطبخ المصري','يتميز المطبخ المصري بتنوع أطباقه المحلية، ومنها الكشري والفول والطعمية والملوخية والفتة والفطير. وتختلف الوصفات والعادات من منطقة إلى أخرى.','المطبخ والتراث')"><span>🍲</span><strong>المطبخ المصري</strong><small>أطباق ونكهات من مختلف المحافظات</small></button>
+ <button class="culture-card" type="button" onclick="openModal('الموسيقى والفنون','تتنوع الفنون المصرية بين الموسيقى والغناء والمسرح والسينما والفنون الشعبية، وقدمت مصر أسماء مؤثرة في الثقافة العربية.','الفنون')"><span>🎶</span><strong>الموسيقى والفنون</strong><small>تراث فني ممتد ومتجدد</small></button>
+ <button class="culture-card" type="button" onclick="openModal('الحرف التقليدية','تشمل الحرف المصرية أعمال الخيامية والنحاس والنسيج والفخار والزجاج والخشب، وتحمل خبرات متوارثة بين الأجيال.','الحرف')"><span>🧵</span><strong>الحرف التقليدية</strong><small>مهارة يدوية وهوية محلية</small></button>
+ <button class="culture-card" type="button" onclick="openModal('الأعياد والمناسبات','تجتمع في مصر مناسبات دينية ووطنية واجتماعية، وترتبط كثير منها بعادات أسرية وأطعمة وزيارات وتقاليد محلية.','العادات')"><span>🎉</span><strong>الأعياد والمناسبات</strong><small>عادات تجمع العائلات والمجتمعات</small></button>
+</div></div></section>
+
+<section id="quiz" class="section-alt"><div class="container"><div class="heading"><small>تحدي المعرفة</small><h2>اختبر معلوماتك عن مصر 🧠</h2><p>عشرة أسئلة متنوعة، واكتشف نتيجتك</p></div><div class="quiz" id="quizBox"><div id="quizArea"><div style="display:flex;justify-content:space-between;font-size:13px"><span id="qnum">السؤال 1 من 10</span><span id="score">النتيجة: 0</span></div><div class="progress" role="progressbar" aria-label="تقدم الاختبار" aria-valuemin="0" aria-valuemax="10" id="progressBar"><div id="progress"></div></div><div class="question" id="question"></div><div class="answers" id="answers"></div><div class="quiz-footer"><span id="feedback" aria-live="polite"></span><button class="btn btn-gold" id="next" disabled onclick="nextQ()">التالي ←</button></div></div><div id="result" class="hidden" style="text-align:center"><h2 id="resultScore"></h2><p id="resultText"></p><button class="btn btn-gold" onclick="restartQuiz()">إعادة الاختبار</button></div></div></div></section>
+
+<section id="about" class="section-alt"><div class="container about-box"><div><small>عن المشروع</small><h2>مصر تستحق أن تُروى</h2><p>«مصر | حكاية وطن» مشروع معرفي تعريفي يهدف إلى تقديم مدخل مبسط لاستكشاف جغرافية مصر وتاريخها ومعالمها وشخصياتها. صُمم ليكون سهل الاستخدام على الكمبيوتر والهاتف، مع روابط للمصادر الخارجية لمزيد من القراءة.</p><p class="about-note">المحتوى مختصر وتثقيفي، وقد تتغير المعلومات والروابط بمرور الوقت. راجع المصادر الرسمية عند الحاجة إلى معلومة تفصيلية أو حديثة.</p></div><div class="about-mark">🇪🇬<strong>مصر</strong><span>حكاية وطن</span></div></div></section>
+</main>
+
+<footer><div class="container"><div class="footergrid"><div><h3>🇪🇬 مصر | حكاية وطن</h3><p>موسوعة تعليمية وثقافية لاستكشاف تاريخ مصر وحضارتها ومحافظاتها وشخصياتها.</p></div><div><h3>استكشف</h3><p><a href="#monuments">الآثار</a></p><p><a href="#governorates">المحافظات</a></p><p><a href="#people">الشخصيات</a></p><p><a href="#tourism">السياحة</a></p><p><a href="#culture">الثقافة</a></p></div><div><h3>المعرفة</h3><p><a href="#news">الأخبار</a></p><p><a href="#quiz">الاختبارات</a></p><p><a href="#presidency">الرئاسة</a></p><p><a href="#about">عن الموسوعة</a></p></div></div>
+<details class="image-credits"><summary>مصادر الصور وحقوق الاستخدام</summary><p>تستخدم الموسوعة صورًا من Wikimedia Commons ومصادر مؤسسية أخرى. افتح رابط «مصدر الصورة» لمراجعة صفحة الملف وبيانات المصوّر والترخيص قبل إعادة الاستخدام. قد تتغير إتاحة الصور والروابط بمرور الوقت.</p><p>صورة السيدة انتصار السيسي: <a href="https://alqaheranews.net/news/21184/" target="_blank" rel="noopener noreferrer">القاهرة الإخبارية</a>. صورة الرئيس: <a href="https://commons.wikimedia.org/wiki/File:Abd_al-Fattah_al-Sisi_(crop).png" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</p></details>
+<div class="copy">© 2026 مصر | حكاية وطن — تصميم وتطوير: <strong style="color:#d6b36c">مروان محمد</strong> — الصور تُحمّل من الإنترنت</div></div></footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="العودة إلى أعلى الصفحة" title="العودة للأعلى" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<button class="assistant-launch" onclick="toggleAssistant()" title="مساعد الموسوعة" aria-label="فتح مساعد الموسوعة">✦</button>
+<div class="assistant" id="assistant" role="region" aria-label="مساعد الموسوعة"><div class="assistant-head"><div><strong>🇪🇬 مساعد موسوعة مصر</strong><small>مساعد إرشادي داخل الموقع</small></div><button onclick="toggleAssistant()" aria-label="إغلاق المساعد">×</button></div><div class="chat-messages" id="messages"><div class="msg bot">أهلاً بك في موسوعة مصر! 👋
+أنا مساعدك لاستكشاف مصر.
+تحب أساعدك في إيه؟</div><div class="quick" id="quick"><button onclick="quickAsk('كيف أبحث عن أثر؟')">🔎 كيف أبحث عن أثر؟</button><button onclick="quickAsk('أريد معرفة المحافظات')">🗺️ المحافظات</button><button onclick="quickAsk('أريد استكشاف الآثار')">🏛️ الآثار</button><button onclick="quickAsk('أريد معرفة الشخصيات المصرية')">🌟 الشخصيات</button><button onclick="quickAsk('أريد أخبار مصر')">📰 أخبار مصر</button><button onclick="quickAsk('أريد اختبار معلوماتي')">🧠 اختبر نفسي</button></div></div><div class="chat-input"><input id="chatInput" placeholder="اكتب سؤالك هنا..." onkeydown="if(event.key==='Enter')sendChat()" aria-label="رسالتك للمساعد"><button onclick="sendChat()">إرسال</button></div></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle" onclick="if(event.target===this)closeModal()"><div class="modal-content"><button class="close" onclick="closeModal()" aria-label="إغلاق">×</button><span class="pill" id="modalTag">موسوعة مصر</span><h2 id="modalTitle"></h2><p id="modalDesc"></p></div></div>
+<noscript><div class="noscript-note">لتشغيل البحث والاختبار وتحميل البطاقات التفاعلية، فعّل JavaScript في المتصفح.</div></noscript>
+
+<script>
+'use strict';
+
+// بيانات الآثار. لكل صورة رابط أساسي وبدائل عند تعذر التحميل.
+const monuments=[
+ {name:'أهرامات الجيزة',category:'آثار فرعونية',emoji:'🏜️',image:'https://commons.wikimedia.org/wiki/Special:FilePath/The_Giza_Pyramids.jpg?width=1200',backups:['https://commons.wikimedia.org/wiki/Special:FilePath/Giza-pyramids.JPG?width=1200'],source:'https://commons.wikimedia.org/wiki/File:The_Giza_Pyramids.jpg',desc:'تقع في هضبة الجيزة، وتضم أهرامات خوفو وخفرع ومنقرع، وهي من أبرز شواهد العمارة المصرية القديمة.'},
+ {name:'أبو الهول',category:'آثار فرعونية',emoji:'🗿',image:'https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Sphinx_of_Giza,_Cairo,_Egypt.jpg?width=1200',backups:['https://commons.wikimedia.org/wiki/Special:FilePath/Great_Sphinx_of_Giza_%28%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84%29.jpg?width=1200'],source:'https://commons.wikimedia.org/wiki/File:The_Great_Sphinx_of_Giza,_Cairo,_Egypt.jpg',desc:'تمثال أثري على هضبة الجيزة، يجمع بين جسم الأسد ورأس الإنسان، ويعد من أشهر رموز الحضارة المصرية.'},
+ {name:'معبدا أبو سمبل',category:'آثار فرعونية',emoji:'🏛️',image:'https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel_Great_Temple.jpg?width=1200',backups:['https://commons.wikimedia.org/wiki/Special:FilePath/Great_Temple_of_Abu_Simbel_%283%29.jpg?width=1200'],source:'https://commons.wikimedia.org/wiki/File:Abu_Simbel_Great_Temple.jpg',desc:'يقعان جنوب أسوان، وشُيدا في عهد الملك رمسيس الثاني، ونُقلا إلى موقعهما الحالي ضمن حملة إنقاذ آثار النوبة.'},
+ {name:'المتحف المصري الكبير',category:'متاحف',emoji:'🏺',image:'https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Egyptian_Museum_Facade.jpg?width=1200',backups:['https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Egyptian_Museum.jpg?width=1200'],source:'https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_Facade.jpg',desc:'متحف أثري كبير بالقرب من أهرامات الجيزة، يعرض مجموعات مميزة من آثار مصر القديمة.'},
+ {name:'معبد الكرنك',category:'آثار فرعونية',emoji:'🏛️',image:'https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Hypostyle_Hall_-_Karnak_Temple.jpg?width=1200',backups:['https://commons.wikimedia.org/wiki/Special:FilePath/Great_Hypostyle_Hall_Karnak.jpg?width=1200'],source:'https://commons.wikimedia.org/wiki/File:The_Great_Hypostyle_Hall_-_Karnak_Temple.jpg',desc:'مجمع معابد أثري في الأقصر، يشتهر ببهو الأعمدة الكبرى والصروح والنقوش.'},
+ {name:'قلعة قايتباي',category:'آثار إسلامية',emoji:'🏰',image:'https://upload.wikimedia.org/wikipedia/commons/3/34/Front_View_of_Citadel_of_Qaitbay_in_Alexandria_%D9%85%D9%86%D8%B8%D8%B1_%D8%A3%D9%85%D8%A7%D9%85%D9%89_%D9%84%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%89_%D8%A8%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9.jpg',source:'https://commons.wikimedia.org/wiki/File:Front_View_of_Citadel_of_Qaitbay_in_Alexandria',desc:'قلعة تاريخية على ساحل الإسكندرية، شيدها السلطان الأشرف قايتباي في القرن الخامس عشر الميلادي.'},
+ {name:'مكتبة الإسكندرية',category:'ثقافة ومعرفة',emoji:'📚',image:'https://commons.wikimedia.org/wiki/Special:FilePath/Bibliotheca_Alexandrina_GLAM_EGY_05.jpg?width=1200',source:'https://commons.wikimedia.org/wiki/File:Bibliotheca_Alexandrina_GLAM_EGY_05.jpg',desc:'صرح ثقافي ومعرفي حديث في الإسكندرية، يستلهم مكانة المدينة التاريخية كمركز للعلم والفكر.'},
+{
+  name: 'وادي الملوك',
+  category: 'المقابر الأثرية',
+  emoji: '🏺',
+  alt: 'منظر لوادي الملوك في الأقصر',
+  image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzqamTiqTay9uiAMjNMpwncyRZ0vsuqReAaX3ujNxxCg&s=10',
+  source: 'https://www.google.com/',
+  desc: 'يقع وادي الملوك في الضفة الغربية لمدينة الأقصر، ويضم مقابر عدد من ملوك مصر القديمة، ويُعد من أهم المواقع الأثرية في العالم.'
+} , {
+  name: 'معبد الأقصر',
+  category: 'المعابد المصرية',
+  emoji: '🏛️',
+  alt: 'صورة لمعبد الأقصر ومعالمه الأثرية',
+  image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKWGetR7kp5ITfveFnPJrxXxxgmBRPLP-ss4BNWWAr2w&s=10',
+  source: 'https://www.google.com/',
+  desc: 'يُعد معبد الأقصر من أبرز آثار الحضارة المصرية القديمة، ويتميز بأعمدته الضخمة ونقوشه التاريخية التي تحكي عظمة مصر.'
+}
+];
+
+const tourism=[
+ {name:'شرم الشيخ',category:'سياحة ساحلية',emoji:'🌊',image:'https://commons.wikimedia.org/wiki/Special:FilePath/Sharm_el-Sheikh.jpg?width=1200',backups:['https://commons.wikimedia.org/wiki/Special:FilePath/Sharm_el_Sheikh.jpg?width=1200'],source:'https://commons.wikimedia.org/wiki/Special:FilePath/Sharm_el-Sheikh.jpg',desc:'مدينة سياحية في جنوب سيناء تشتهر بالشواطئ والأنشطة البحرية والشعاب المرجانية.'},
+ {name:'الغردقة',category:'البحر الأحمر',emoji:'🐠',image:'https://commons.wikimedia.org/wiki/Special:FilePath/Red_sea_in_hurghada.jpg?width=1200',backups:['https://commons.wikimedia.org/wiki/Special:FilePath/Hurghada.jpg?width=1200'],source:'https://commons.wikimedia.org/wiki/Special:FilePath/Red_sea_in_hurghada.jpg',desc:'مدينة على ساحل البحر الأحمر تشتهر بالشواطئ والأنشطة البحرية والحياة المرجانية.'},
+ {
+  name: 'واحة سيوة',
+  category: 'الواحات المصرية',
+  emoji: '🌴',
+  alt: 'مناظر طبيعية لواحة سيوة وبحيراتها ونخيلها',
+  image: 'https://bedouintrails.com/_next/image?url=https%3A%2F%2Fajbq1axiephol0ql.public.blob.vercel-storage.com%2Fuploads%2Fimages%2Fblogs%2Fc8ffb268-33f0-4bd9-a2cd-9db2705ed170.jpg&w=3840&q=75',
+  source: 'https://bedouintrails.com/',
+  desc: 'واحة سيوة الساحرة في الصحراء الغربية، تتميز ببحيراتها المالحة وعيون المياه الطبيعية وبساتين النخيل والمناظر الصحراوية الخلابة.'
+}
+,
+{
+  name: 'النيل في القاهرة',
+  category: 'نهر النيل',
+  emoji: '⛵',
+  alt: 'صورة لنهر النيل في القاهرة ومياهه الممتدة',
+  image: 'https://images.openai.com/static-rsc-4/tWKBD54zMSn1E9OXLlURGuwe9Rs-7UjHSeLyUkSrZhpPLsE9WOvftEMIGAQr0HPieYQoNLQVE7xfO5b8lXQoton_6fEteTkp3jmYNerdiwn9NeUjFo-B_w742R28jirDeUkq-al-bAYbZFcgZFirxBOlr8n7WaVzdVW-DzOj1HSb2FeZ0cZzprlvG3jKzvod?purpose=inline',
+  source: 'https://commons.wikimedia.org/wiki/File:Felucca_on_the_Nile_in_Cairo.jpg',
+  desc: 'مشهد لنهر النيل في القاهرة، يبرز جمال المياه واتساع النهر والحياة على ضفافه.'
+}
+];
+
+const people=[
+ {name:'الدكتور مجدي يعقوب',category:'الطب والعمل الإنساني',emoji:'🫀',kind:'portrait',image:'https://commons.wikimedia.org/wiki/Special:FilePath/Magdi_Yacoub.JPG?width=1000',backups:['https://commons.wikimedia.org/wiki/Special:FilePath/M_Yacoub.JPG?width=1000'],source:'https://commons.wikimedia.org/wiki/Category:Magdi_Yacoub',desc:'جراح قلب مصري عالمي، أسهم في تطوير جراحات القلب والعمل الطبي والإنساني.'},
+ {name:'أحمد زويل',category:'العلم والبحث',emoji:'🔬',kind:'portrait',image:'https://commons.wikimedia.org/wiki/Special:FilePath/Ahmed_Zewail_%282010%29_%28cropped%29.jpg?width=1000',source:'https://commons.wikimedia.org/wiki/Category:Ahmed_Zewail',desc:'عالم كيمياء مصري حصل على جائزة نوبل في الكيمياء عام 1999 عن أبحاثه في كيمياء الفيمتو.'},
+ {name:'نجيب محفوظ',category:'الأدب والثقافة',emoji:'📚',kind:'portrait',image:'https://commons.wikimedia.org/wiki/Special:FilePath/Naguib_Mahfouz_HR.jpg?width=1000',source:'https://commons.wikimedia.org/wiki/File:Naguib_Mahfouz_HR.jpg',desc:'أديب وروائي مصري حصل على جائزة نوبل في الأدب عام 1988.'},
+ {name:'أم كلثوم',category:'الفن والموسيقى',emoji:'🎼',kind:'portrait',image:'https://commons.wikimedia.org/wiki/Special:FilePath/Umm_Kulthum4.jpg?width=1000',source:'https://commons.wikimedia.org/wiki/File:Umm_Kulthum4.jpg',desc:'مطربة مصرية من أبرز رموز الغناء العربي في القرن العشرين.'},
+ {name:'محمد صلاح',category:'الرياضة',emoji:'⚽',kind:'portrait',image:'https://commons.wikimedia.org/wiki/Special:FilePath/Mo_Salah.jpg?width=1000',source:'https://commons.wikimedia.org/wiki/File:Mo_Salah.jpg',desc:'لاعب كرة قدم مصري دولي، من أبرز اللاعبين المصريين في الملاعب العالمية.'},
+ {name:'محمود مختار',category:'الفن والنحت',emoji:'🎨',kind:'portrait',image:'https://commons.wikimedia.org/wiki/Special:FilePath/Mahmoud_Mokhtar.jpg?width=1000',source:'https://commons.wikimedia.org/wiki/File:Mahmoud_Mokhtar.jpg',desc:'نحات مصري من رواد النحت الحديث، ومن أشهر أعماله تمثال نهضة مصر.'}
+];
+
+// عداد موحد لحالة كل الصور، بما فيها صور قسم الرئاسة.
+const imageStats={total:0,loaded:0,failed:0};
+function updateImageProgress(){
+ const el=document.getElementById('imageProgress');if(!el)return;
+ const pending=Math.max(0,imageStats.total-imageStats.loaded-imageStats.failed);
+ if(imageStats.total===0){el.textContent='جاري تجهيز الصور...';return;}
+ if(pending>0){el.textContent=`تم تحميل ${imageStats.loaded} من ${imageStats.total} — الصور المتبقية تُحمَّل تدريجيًا عند الوصول لأقسامها.`;}
+ else if(imageStats.failed>0){el.textContent=`تم تحميل ${imageStats.loaded} من ${imageStats.total} — تعذّر تحميل ${imageStats.failed} صورة بعد تجربة البدائل.`;}
+ else{el.textContent=`اكتمل تحميل الصور: ${imageStats.loaded} من ${imageStats.total} ✅`;}
+}
+
+function prepareImageFrame(frame,img,label,src,emoji,backupSources=[]){
+ if(!frame||!img||!src)return;
+ const urls=[src,...backupSources].filter((url,index,array)=>url&&array.indexOf(url)===index);
+ let activeSource=0,slowTimer=null,started=false,attemptToken=0;
+ frame.classList.add('is-loading');
+ frame.dataset.state='loading';
+ imageStats.total++;
+ const status=document.createElement('div');
+ status.className='image-status';status.setAttribute('role','status');
+ const spinner=document.createElement('span');spinner.className='spinner';spinner.setAttribute('aria-hidden','true');
+ const main=document.createElement('span');main.className='status-main';main.textContent='جاري تحميل صورة '+label+'...';
+ const sub=document.createElement('span');sub.className='status-sub';sub.textContent='قد يستغرق التحميل بضع ثوانٍ حسب سرعة الإنترنت.';
+ const retry=document.createElement('button');retry.className='retry-image';retry.type='button';retry.textContent='إعادة تحميل الصورة';
+ status.append(spinner,main,sub,retry);frame.appendChild(status);
+ const badge=document.createElement('span');badge.className='photo-label';badge.textContent=label;frame.appendChild(badge);
+ function setState(next){
+  const old=frame.dataset.state;
+  if(old===next)return;
+  if(old==='loaded')imageStats.loaded=Math.max(0,imageStats.loaded-1);
+  if(old==='error')imageStats.failed=Math.max(0,imageStats.failed-1);
+  frame.dataset.state=next;
+  if(next==='loaded')imageStats.loaded++;
+  if(next==='error')imageStats.failed++;
+  updateImageProgress();
+ }
+ function clearTimer(){if(slowTimer){clearTimeout(slowTimer);slowTimer=null;}}
+ function showFailure(){
+  clearTimer();
+  if(activeSource<urls.length-1){
+   activeSource++;
+   main.textContent='نجرب مصدرًا بديلًا لصورة '+label+'...';
+   sub.textContent='لم يعمل الرابط السابق، نحاول رابطًا آخر.';
+   loadCurrent();
+   return;
+  }
+  frame.classList.remove('is-loading','is-loaded');frame.classList.add('is-error');
+  spinner.style.display='none';main.textContent='تعذّر تحميل صورة '+label;
+  sub.textContent='تأكد من اتصال الإنترنت، أو أعد المحاولة لاحقًا.';
+  retry.style.display='inline-block';setState('error');
+ }
+ function loadCurrent(){
+  clearTimer();
+  const token=++attemptToken;
+  const requestedUrl=urls[activeSource];
+  frame.classList.remove('is-error','is-loaded');frame.classList.add('is-loading');
+  spinner.style.display='block';retry.style.display='none';
+  img.onload=()=>{
+   if(token!==attemptToken)return;
+   if(!img.naturalWidth){showFailure();return;}
+   clearTimer();frame.classList.remove('is-loading','is-error');frame.classList.add('is-loaded');
+   spinner.style.display='none';retry.style.display='none';setState('loaded');
+  };
+  img.onerror=()=>{if(token===attemptToken)showFailure();};
+  slowTimer=setTimeout(()=>{
+   if(token===attemptToken&&frame.dataset.state==='loading'){
+    main.textContent='التحميل يستغرق وقتًا أطول من المعتاد...';
+    sub.textContent='سنجرّب مصدرًا بديلًا إذا لم تكتمل الصورة.';
+    showFailure();
+   }
+  },16000);
+  img.src=requestedUrl;
+ }
+ retry.addEventListener('click',event=>{
+  event.preventDefault();event.stopPropagation();activeSource=0;
+  main.textContent='نعيد تحميل صورة '+label+'...';sub.textContent='جاري المحاولة مرة أخرى.';
+  setState('loading');loadCurrent();
+ });
+ function start(){if(started)return;started=true;loadCurrent();}
+ if('IntersectionObserver'in window){
+  const observer=new IntersectionObserver(entries=>{
+   if(entries.some(entry=>entry.isIntersecting)){start();observer.disconnect();}
+  },{rootMargin:'220px'});
+  observer.observe(frame);
+ }else{start();}
+ updateImageProgress();
+}
+function makeCard(item,tag){
+ const card=document.createElement('article');card.className='card';
+ const photo=document.createElement('div');photo.className='photo'+(item.kind==='portrait'?' portrait':'');
+ const img=document.createElement('img');img.alt=item.alt||('صورة '+item.name);img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';
+ const fallback=document.createElement('div');fallback.className='fallback';fallback.textContent=item.emoji||'🇪🇬';photo.append(img,fallback);
+ prepareImageFrame(photo,img,item.name,item.image,item.emoji||'🇪🇬',item.backups||[]);
+ const body=document.createElement('div');body.className='card-body';
+ const pill=document.createElement('span');pill.className='pill';pill.textContent=item.category||tag;
+ const h=document.createElement('h3');h.textContent=item.name;
+ const p=document.createElement('p');p.textContent=item.desc;
+ const more=document.createElement('button');more.type='button';more.className='more';more.textContent='اكتشف المزيد ←';more.onclick=()=>openModal(item.name,item.desc,tag);
+ body.append(pill,h,p,more);
+ if(item.source){const credit=document.createElement('a');credit.className='more credit-link';credit.href=item.source;credit.target='_blank';credit.rel='noopener noreferrer';credit.textContent='مصدر الصورة ↗';credit.addEventListener('click',e=>e.stopPropagation());body.appendChild(credit);}
+ card.append(photo,body);return card;
+}
+monuments.forEach(x=>document.getElementById('monumentGrid').appendChild(makeCard(x,'الآثار')));
+tourism.forEach(x=>document.getElementById('tourismGrid').appendChild(makeCard(x,'السياحة')));
+people.forEach(x=>document.getElementById('peopleGrid').appendChild(makeCard(x,'شخصيات مصرية')));
+document.querySelectorAll('.person-photo img[data-src]').forEach(img=>{const frame=img.closest('.person-photo');prepareImageFrame(frame,img,img.dataset.label||img.alt,img.dataset.src,img.dataset.emoji||'🇪🇬',[]);});
+
+// المحافظات المصرية
+const govs=[
+ ['القاهرة','عاصمة مصر وأحد أهم مراكزها الإدارية والثقافية.'],['الإسكندرية','مدينة ساحلية تاريخية على البحر المتوسط.'],['الجيزة','تضم الأهرامات وأبو الهول والعديد من المواقع الأثرية.'],['القليوبية','من محافظات إقليم القاهرة الكبرى.'],['المنوفية','محافظة في دلتا النيل تشتهر بالنشاط الزراعي والتعليمي.'],['الغربية','محافظة دلتاوية وعاصمتها طنطا.'],['الدقهلية','محافظة في الدلتا وعاصمتها المنصورة.'],['الشرقية','تضم مدينة الزقازيق ومواقع تاريخية.'],['كفر الشيخ','تطل على البحر المتوسط وبحيرة البرلس.'],['دمياط','تشتهر بصناعة الأثاث وموقعها الساحلي.'],['البحيرة','تضم دمنهور ورشيد ومناطق زراعية.'],['بورسعيد','مدينة ساحلية عند المدخل الشمالي لقناة السويس.'],['الإسماعيلية','مدينة على قناة السويس وتتميز بموقعها بين مدن القناة.'],['السويس','مدينة مهمة عند المدخل الجنوبي لقناة السويس.'],['شمال سيناء','محافظة في شبه جزيرة سيناء.'],['جنوب سيناء','تضم شرم الشيخ وسانت كاترين.'],['بني سويف','محافظة في صعيد مصر على ضفاف النيل.'],['الفيوم','تشتهر ببحيرة قارون ووادي الريان.'],['المنيا','تضم مواقع أثرية مثل بني حسن وتل العمارنة.'],['أسيوط','من محافظات صعيد مصر.'],['سوهاج','تضم مواقع أثرية وتراثية مهمة.'],['قنا','تضم معبد دندرة.'],['الأقصر','تشتهر بمعابد الكرنك والأقصر ومقابر وادي الملوك.'],['أسوان','تشتهر بالنيل والسد العالي ومعبدي أبو سمبل.'],['البحر الأحمر','تضم الغردقة ومرسى علم.'],['الوادي الجديد','محافظة واسعة تضم الواحات.'],['مطروح','تشتهر بمرسى مطروح وواحة سيوة.']
+];
+const govlist=document.getElementById('govlist');
+govs.forEach(([name,desc])=>{const b=document.createElement('button');b.className='gov';b.type='button';b.textContent='📍 '+name;b.onclick=()=>{const d=document.getElementById('govdetail');d.style.display='block';d.dataset.searchEmpty='';d.replaceChildren();const h=document.createElement('h3');h.textContent='محافظة '+name;const p=document.createElement('p');p.textContent=desc;d.append(h,p);d.scrollIntoView({behavior:'smooth',block:'nearest'});};govlist.appendChild(b);});
+function normalizeArabic(value){return String(value).toLowerCase().replace(/[\u064B-\u065F\u0670ـ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/\s+/g,' ').trim();}
+function filterGov(){const q=normalizeArabic(document.getElementById('govSearch').value);let shown=0;[...govlist.children].forEach(b=>{const match=normalizeArabic(b.textContent).includes(q);b.hidden=!match;if(match)shown++;});const detail=document.getElementById('govdetail');if(q&&shown===0){detail.style.display='block';detail.dataset.searchEmpty='yes';detail.textContent='لا توجد محافظة بهذا الاسم. راجع الكتابة وحاول مرة أخرى.';}else if(detail.dataset.searchEmpty==='yes'){detail.style.display='none';detail.dataset.searchEmpty='';}}
+
+// البحث الشامل: محافظات وآثار وسياحة وشخصيات وأقسام الموقع.
+const searchData=[
+ ...govs.map(x=>({name:x[0],desc:x[1],section:'المحافظات',target:'governorates',aliases:'محافظة'})),
+ ...monuments.map(x=>({name:x.name,desc:x.desc,section:'الآثار',item:x})),
+ ...tourism.map(x=>({name:x.name,desc:x.desc,section:'السياحة',item:x})),
+ ...people.map(x=>({name:x.name,desc:x.desc,section:'الشخصيات',item:x})),
+ {name:'عبد الفتاح السيسي',desc:'رئيس جمهورية مصر العربية',section:'الرئاسة',target:'presidency'},
+ {name:'انتصار السيسي',desc:'قرينة رئيس الجمهورية',section:'الرئاسة',target:'presidency'},
+ {name:'المطبخ المصري',desc:'الأطعمة والعادات الغذائية المصرية',section:'الثقافة',target:'culture'},
+ {name:'الموسيقى والفنون',desc:'الفنون المصرية والموسيقى والغناء',section:'الثقافة',target:'culture'},
+ {name:'الحرف التقليدية',desc:'الحرف والصناعات اليدوية المصرية',section:'الثقافة',target:'culture'}
+];
+const searchInput=document.getElementById('search'),suggestions=document.getElementById('suggestions');
+function renderSearch(){
+ const q=normalizeArabic(searchInput.value);suggestions.replaceChildren();
+ if(!q){suggestions.classList.remove('show');return;}
+ const matches=searchData.filter(x=>normalizeArabic([x.name,x.desc,x.section,x.aliases||''].join(' ')).includes(q)).slice(0,10);
+ if(!matches.length){const row=document.createElement('div');row.className='suggestion no-result';row.textContent='لا توجد نتائج في الموسوعة. جرّب كلمة أخرى.';row.setAttribute('aria-live','polite');suggestions.appendChild(row);}
+ else matches.forEach(x=>{
+  const row=document.createElement('button');row.type='button';row.className='suggestion';
+  const title=document.createElement('strong');title.textContent=x.name;
+  const small=document.createElement('small');small.textContent=x.section+' · '+x.desc;
+  row.append(title,small);
+  row.addEventListener('click',()=>{
+   suggestions.classList.remove('show');
+   if(x.item)openModal(x.name,x.desc,x.section);
+   else if(x.target==='governorates'){
+    document.getElementById('govSearch').value=x.name;filterGov();
+    const button=[...govlist.children].find(b=>normalizeArabic(b.textContent).includes(normalizeArabic(x.name)));
+    if(button)button.click();document.getElementById('governorates').scrollIntoView({behavior:'smooth'});
+   }else if(x.target){document.getElementById(x.target).scrollIntoView({behavior:'smooth'});}
+  });suggestions.appendChild(row);
+ });
+ suggestions.classList.add('show');
+}
+searchInput.addEventListener('input',renderSearch);
+searchInput.addEventListener('keydown',e=>{if(e.key==='Enter')doSearch();if(e.key==='Escape')suggestions.classList.remove('show');});
+function doSearch(){renderSearch();const first=suggestions.querySelector('button.suggestion');if(first)first.click();}
+document.addEventListener('click',e=>{if(!e.target.closest('.search-wrap'))suggestions.classList.remove('show');});
+// نافذة التفاصيل
+function openModal(title,desc,tag){const modal=document.getElementById('modal');document.getElementById('modalTitle').textContent=title;document.getElementById('modalDesc').textContent=desc;document.getElementById('modalTag').textContent=tag;modal.style.display='flex';modal.setAttribute('aria-hidden','false');document.body.classList.add('modal-open');modal.querySelector('.close').focus();}
+function closeModal(){const modal=document.getElementById('modal');modal.style.display='none';modal.setAttribute('aria-hidden','true');document.body.classList.remove('modal-open');}
+document.addEventListener('keydown',event=>{if(event.key==='Escape'){closeModal();suggestions.classList.remove('show');}});
+
+// الوضع الليلي مع حفظ اختيار الزائر
+function applyTheme(dark){document.body.classList.toggle('dark',dark);const values=dark?{'--bg':'#17241e','--paper':'#21332a','--text':'#f1f1e8','--muted':'#bdc6bd','--border':'#3b4c40','--section':'#1c2d24'}:{'--bg':'#f5f1e8','--paper':'#fffdf8','--text':'#25352d','--muted':'#778178','--border':'#e9e1d2','--section':'#eee8da'};Object.entries(values).forEach(([key,value])=>document.documentElement.style.setProperty(key,value));try{localStorage.setItem('masr-theme',dark?'dark':'light');}catch(error){}}
+function toggleDark(){applyTheme(!document.body.classList.contains('dark'));}
+try{applyTheme(localStorage.getItem('masr-theme')==='dark');}catch(error){applyTheme(false);}
+
+// الاختبار التفاعلي
+const questions=[
+ ['ما عاصمة مصر؟',['القاهرة','الإسكندرية','الأقصر','أسوان'],0],['أين تقع الأهرامات؟',['أسوان','الجيزة','المنوفية','دمياط'],1],['ما النهر الذي يمر بمصر؟',['الأمازون','النيل','الفرات','الدانوب'],1],['أين يقع معبد أبو سمبل؟',['أسوان','القاهرة','الفيوم','طنطا'],0],['من العالم المصري الحاصل على نوبل في الكيمياء؟',['نجيب محفوظ','أحمد زويل','مجدي يعقوب','طه حسين'],1],['أين يقع معبد الكرنك؟',['الأقصر','السويس','المنصورة','مطروح'],0],['كم عدد محافظات مصر؟',['25','26','27','28'],2],['من صاحب تمثال نهضة مصر؟',['محمود مختار','أحمد زويل','نجيب محفوظ','محمد صلاح'],0],['بماذا تشتهر دمياط؟',['صناعة الأثاث','السياحة الجبلية','مناجم الذهب','زراعة البن'],0],['ما البحر الذي يحد مصر شمالاً؟',['الأحمر','المتوسط','العربي','الميت'],1]
+];
+let qi=0,score=0,answered=false;
+function renderQ(){const q=questions[qi];answered=false;document.getElementById('qnum').textContent=`السؤال ${qi+1} من ${questions.length}`;document.getElementById('score').textContent='النتيجة: '+score;document.getElementById('progress').style.width=(qi/questions.length*100)+'%';document.getElementById('progressBar').setAttribute('aria-valuenow',qi);document.getElementById('question').textContent=q[0];document.getElementById('feedback').textContent='';const next=document.getElementById('next');next.disabled=true;next.textContent=qi===questions.length-1?'النتيجة':'التالي ←';const area=document.getElementById('answers');area.innerHTML='';q[1].forEach((a,i)=>{const b=document.createElement('button');b.className='answer';b.type='button';b.textContent=a;b.onclick=()=>choose(i,b);area.appendChild(b);});}
+function choose(i,b){if(answered)return;answered=true;const correct=questions[qi][2];[...document.querySelectorAll('.answer')].forEach((x,j)=>{x.disabled=true;if(j===correct)x.classList.add('correct');});if(i===correct){score++;document.getElementById('feedback').textContent='إجابة صحيحة! أحسنت 👏';}else{b.classList.add('wrong');document.getElementById('feedback').textContent='الإجابة الصحيحة موضحة باللون الأخضر.';}document.getElementById('score').textContent='النتيجة: '+score;document.getElementById('next').disabled=false;}
+function nextQ(){if(!answered)return;qi++;if(qi===questions.length){document.getElementById('quizArea').classList.add('hidden');document.getElementById('result').classList.remove('hidden');document.getElementById('progress').style.width='100%';document.getElementById('progressBar').setAttribute('aria-valuenow',questions.length);document.getElementById('resultScore').textContent=`نتيجتك ${score} من ${questions.length}`;document.getElementById('resultText').textContent=score>=8?'ممتاز! معلوماتك قوية عن مصر 🏆':score>=5?'أداء جيد، واصل اكتشاف مصر!':'ابدأ رحلة المعرفة وحاول مرة أخرى 🇪🇬';try{const best=Math.max(score,Number(localStorage.getItem('masr-best-score')||0));localStorage.setItem('masr-best-score',String(best));document.getElementById('resultText').textContent+=' — أفضل نتيجة محفوظة على هذا الجهاز: '+best+'/'+questions.length;}catch(error){}}else{renderQ();}}
+function restartQuiz(){qi=0;score=0;document.getElementById('quizArea').classList.remove('hidden');document.getElementById('result').classList.add('hidden');renderQ();}
+renderQ();
+
+// تفاعلات عامة: شريط تقدم القراءة، زر العودة للأعلى، وإغلاق قائمة الهاتف.
+const readingProgress=document.getElementById('readingProgress');
+const backTop=document.getElementById('backTop');
+function updateScrollUI(){
+ const max=document.documentElement.scrollHeight-window.innerHeight;
+ const ratio=max>0?window.scrollY/max:0;
+ if(readingProgress)readingProgress.style.width=(ratio*100)+'%';
+ if(backTop)backTop.classList.toggle('visible',window.scrollY>500);
+}
+window.addEventListener('scroll',updateScrollUI,{passive:true});window.addEventListener('resize',updateScrollUI);updateScrollUI();
+document.querySelectorAll('#links a').forEach(link=>link.addEventListener('click',()=>document.getElementById('links').classList.remove('show')));
+
+// مساعد الموسوعة. يعمل محليًا للإرشاد إلى أقسام الموقع ولا يدّعي أنه خدمة ذكاء اصطناعي متصلة.
+function toggleAssistant(){const panel=document.getElementById('assistant');panel.classList.toggle('open');if(panel.classList.contains('open'))document.getElementById('chatInput').focus();}
+function addMessage(text,type){const m=document.createElement('div');m.className='msg '+type;m.textContent=text;const box=document.getElementById('messages');box.appendChild(m);box.scrollTop=box.scrollHeight;}
+function showQuick(items){const box=document.getElementById('messages');const row=document.createElement('div');row.className='quick';items.forEach(x=>{const b=document.createElement('button');b.textContent=x[0];b.onclick=()=>quickAsk(x[1]);row.appendChild(b);});box.appendChild(row);box.scrollTop=box.scrollHeight;}
+const botDestinations={'اذهب للمحافظات':'governorates','افتح الآثار':'monuments','افتح السياحة':'tourism','اذهب للأخبار':'news','ابدأ الاختبار':'quiz','افتح الشخصيات':'people','افتح الرئاسة':'presidency','اذهب للثقافة':'culture'};
+function navigateBot(q){const target=botDestinations[q];if(target)document.getElementById(target).scrollIntoView({behavior:'smooth'});}
+function quickAsk(q){addMessage(q,'user');answerBot(q);navigateBot(q);}
+function sendChat(){const input=document.getElementById('chatInput');const q=input.value.trim();if(!q)return;input.value='';addMessage(q,'user');answerBot(q);}
+function answerBot(q){const t=normalizeArabic(q);let response='',choices=[];
+ if(t.includes('بحث')||t.includes('ابحث')||t.includes('اثر')){response='للبحث عن أي شيء في الموسوعة، اكتب اسمه في مربع البحث أعلى الصفحة. ستظهر لك اقتراحات أثناء الكتابة. اضغط على النتيجة لفتح التفاصيل أو الانتقال إلى القسم.';choices=[['🔎 افتح البحث','ابحث عن الأهرامات']];}
+ else if(t.includes('محافظ')||t.includes('خريط')){response='يضم قسم المحافظات محافظات مصر الـ27. يمكنك كتابة اسم المحافظة في خانة البحث الخاصة بها، ثم الضغط على اسمها لقراءة نبذة عنها.';choices=[['🗺️ افتح المحافظات','اذهب للمحافظات']];}
+ else if(t.includes('اخبار')||t.includes('خبر')){response='يمكنك متابعة أخبار مصر من خلال روابط المؤسسات والمصادر الإخبارية الموجودة في قسم الأخبار. الروابط تفتح المواقع الأصلية.';choices=[['📰 افتح الأخبار','اذهب للأخبار']];}
+ else if(t.includes('اختبار')||t.includes('اختبر')||t.includes('سؤال')){response='قسم اختبر نفسك يحتوي على أسئلة عن التاريخ والجغرافيا والشخصيات المصرية. اختر إجابتك وستظهر لك النتيجة في نهاية الاختبار.';choices=[['🧠 ابدأ الاختبار','ابدأ الاختبار']];}
+ else if(t.includes('رئيس')||t.includes('سيسي')||t.includes('انتصار')){response='يوجد قسم للرئاسة المصرية، ويضم صورًا ومعلومات تعريفية وروابط للموقع الرسمي لرئاسة الجمهورية.';choices=[['🇪🇬 افتح قسم الرئاسة','افتح الرئاسة']];}
+ else if(t.includes('شخصي')||t.includes('مجدي')||t.includes('زويل')||t.includes('صلاح')||t.includes('نجيب')){response='قسم الشخصيات المصرية يضم علماء وأدباء وفنانين ورياضيين، مع نبذة تعريفية عن كل شخصية.';choices=[['🌟 افتح الشخصيات','افتح الشخصيات']];}
+ else if(t.includes('صور')||t.includes('صوره')){response='تظهر الصور في بطاقات الآثار والسياحة والشخصيات والرئاسة. يبدأ التحميل عند الاقتراب من البطاقة، وإذا فشل المصدر الأساسي يحاول الموقع مصدرًا بديلًا، ثم يعرض رمزًا وزرًا لإعادة المحاولة.';choices=[['🏛️ صور الآثار','افتح الآثار'],['🌴 صور السياحة','افتح السياحة']];}
+ else if(t.includes('ثقاف')||t.includes('تراث')||t.includes('اكل')||t.includes('مطبخ')){response='قسم الثقافة والتراث يعرّفك بالمطبخ المصري والفنون والحرف التقليدية والعادات والمناسبات.';choices=[['🎭 افتح الثقافة','اذهب للثقافة']];}
+ else if(t.includes('نيل')){response='ابحث عن بطاقة «النيل في القاهرة» داخل قسم السياحة والطبيعة؛ وهي تعرض مشهدًا لفلوكة على نهر النيل نفسه.';choices=[['⛵ افتح السياحة','افتح السياحة']];}
+ else if(t.includes('مصدر')||t.includes('معلوم')){response='تجد روابط المصادر في قسم «أخبار ومؤسسات مصر»، كما يوجد رابط مصدر الصورة أسفل بعض البطاقات. المعلومات موجزة، لذلك راجع الجهة الرسمية للتفاصيل المحدثة.';choices=[['🔗 افتح المصادر','اذهب للأخبار']];}
+ else if(t.includes('سلام')||t.includes('مرحبا')||t.includes('اهلا')){response='أهلًا بك! يسعدني مساعدتك في اكتشاف مصر. اختر القسم الذي تريد زيارته.';choices=[['الآثار','افتح الآثار'],['المحافظات','اذهب للمحافظات'],['السياحة','افتح السياحة']];}
+ else if(t.includes('افتح')||t.includes('اذهب')||t.includes('انتقل')){response='حاضر! اختر القسم الذي تريد الانتقال إليه.';choices=[['🏛️ الآثار','افتح الآثار'],['🗺️ المحافظات','اذهب للمحافظات'],['🌴 السياحة','افتح السياحة'],['📰 الأخبار','اذهب للأخبار'],['🧠 الاختبار','ابدأ الاختبار'],['🌟 الشخصيات','افتح الشخصيات'],['🇪🇬 الرئاسة','افتح الرئاسة']];}
+ else{response='أقدر أساعدك في استخدام الموسوعة والبحث عن محتواها. اسألني عن قسم أو اكتب اسم أثر أو محافظة أو شخصية مصرية.';choices=[['🏛️ الآثار','افتح الآثار'],['🗺️ المحافظات','اذهب للمحافظات'],['🌴 السياحة','افتح السياحة'],['🌟 الشخصيات','افتح الشخصيات'],['📰 الأخبار','اذهب للأخبار'],['🧠 الاختبار','ابدأ الاختبار']];}
+ setTimeout(()=>{addMessage(response,'bot');if(choices.length)showQuick(choices);},350);
+}
+</script>
+</body>
+</html>
